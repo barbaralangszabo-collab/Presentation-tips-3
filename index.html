@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6 Pillars of Engaging Public Speaking</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Set up the Calibri font globally and the light green background */
+        body {
+            font-family: 'Calibri', sans-serif;
+            background-color: #90EE90; /* Light Green */
+        }
+
+        /* --------------------------------------
+            CSS for 3D Card Flip Effect
+            -------------------------------------- */
+        .card-perspective {
+            perspective: 1000px;
+            height: 100%;
+        }
+
+        .card-container {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            transition: transform 0.8s;
+            transform-style: preserve-3d;
+            cursor: pointer;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+            border-radius: 0.75rem;
+        }
+        
+        .card-container:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+                        0 4px 6px -2px rgba(0, 0, 0
